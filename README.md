@@ -26,15 +26,15 @@ I learn by building. A tutorial tells me what something does; a project makes me
 question → learn → build → break → debug → understand → build better
 ```
 
-| **#386 / 1,063**                    | **5 / 6**                          | **1,450+**                            | **400+**                                   |
+| **#386**                            | **5 / 6**                          | **1,450+**                            | **400+**                                   |
 | ----------------------------------- | ---------------------------------- | ------------------------------------- | ------------------------------------------ |
-| ICPC Algo Queen 2026<br>rank        | problems solved<br>in that contest | DSA / CP problems<br>across platforms | members led as<br>DSA Captain, Devcrest JU |
+| ICPC Algo Queen 2026<br>college-category rank | problems solved<br>in that contest | DSA / CP problems<br>across platforms | members led as<br>DSA Captain, Devcrest JU |
 
 ## 🏆 Proof of work
 
 | Platform                 | Highlight                                                                                            |
 | ------------------------ | ---------------------------------------------------------------------------------------------------- |
-| **ICPC Algo Queen 2026** | Rank **#386 of 1,063**, 5/6 solved. International, ICPC Foundation-endorsed.                         |
+| **ICPC Algo Queen 2026** | Rank **#386** in the college category, 5/6 solved. ICPC Foundation-endorsed.                          |
 | **LeetCode**             | Knight tier, top 0.5% worldwide. 500-day badge.                                                      |
 | **LeetCode Biweekly**    | All-Kill, every problem cleared. ~Rank 155 of 36,465.                                                |
 | **AtCoder**              | Debut rank 92 / 10,763 (7/7 solved). Rank 1 among Indian participants in ABC465. 791 rating (Brown). |
