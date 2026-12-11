@@ -53,7 +53,7 @@ Two people can type on the same line and neither loses a keystroke. Every file i
 
 `React` `Vite` `Yjs` `Monaco` `Node.js` `ws`
 
-[**Live demo**](https://codefusion-collaborative-editor.vercel.app/) · [**Source**](https://github.com/SonamNarula/CodeFusion-a-collaborative-real-time-code-editor)
+[**Source**](https://github.com/SonamNarula/CodeFusion-a-collaborative-real-time-code-editor) · runs locally, setup steps in the README
 
 ### 🎯 [HireLens](https://github.com/SonamNarula/hirelens-nexus)
 
